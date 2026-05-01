@@ -223,6 +223,7 @@ img {
     display: flex;
     align-items: center;
     gap: 0.8rem;
+
 }
 
 .icon-circle {
@@ -233,6 +234,13 @@ img {
 
 .icon-circle.blue {
     background-color: var(--primary);
+}
+
+.logo-image {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+   
 }
 
 #main-header:not(.scrolled) .icon-circle.blue {
@@ -450,6 +458,16 @@ img {
     position: relative;
 }
 
+.image-caption {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--primary);
+    font-family: var(--serif-font);
+    line-height: 1.6;
+}
+
 .image-accent {
     position: absolute;
     width: 200px;
@@ -532,6 +550,10 @@ img {
 }
 
 .service-icon i {
+    width: 24px;
+    height: 24px;
+}
+.service-icon h3 {
     width: 24px;
     height: 24px;
 }
@@ -633,6 +655,36 @@ img {
     color: var(--primary);
 }
 
+/* Spiritual Vision Section */
+.spiritual-vision-section {
+    background: var(--bg-white);
+}
+
+.spiritual-image {
+    position: relative;
+    border-radius: var(--radius-lg);
+   
+    max-width: 62%;
+    margin: 0 auto;
+}
+
+.spiritual-image .image-wrapper {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-medium);
+}
+
+.spiritual-text h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.spiritual-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 /* FAQ Accordion */
 .faq-accordion {
     margin-top: 3rem;
@@ -706,7 +758,20 @@ img {
 
 .cta-actions {
     display: flex;
+    flex-direction: column;
     gap: 1rem;
+    align-items: center;
+}
+
+.cta-buttons-row {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-location-btn {
+    width: auto;
 }
 
 /* Footer */
@@ -1154,6 +1219,12 @@ img {
     .cta-actions {
         flex-direction: column;
         gap: 0.8rem;
+        width: 100%;
+        align-items: stretch;
+    }
+
+    .cta-buttons-row {
+        flex-direction: column;
         width: 100%;
     }
 
